@@ -10,7 +10,6 @@ export function turnVeil(state, direction, seconds) {
 export function settleVeil(state) {
   if (state.active >= 3 || state.settling) return false;
   if (Math.abs(wrap(state.angles[state.active])) > .16) return false;
-  state.angles[state.active] = 0;
   state.settling = 3.8;
   state.assist = false;
   state.targetDim = (state.active + 1) / 3;
@@ -26,8 +25,10 @@ export function advanceEvening(state, elapsed) {
     else { state.angles[state.active] = 0; state.assist = false; }
   }
   if (state.settling > 0) {
+    state.angles[state.active] *= Math.exp(-dt * 2.2);
     state.settling = Math.max(0, state.settling - dt);
     if (!state.settling) {
+      state.angles[state.active] = 0;
       state.active += 1;
       if (state.active === 3) state.breath = 0;
     }

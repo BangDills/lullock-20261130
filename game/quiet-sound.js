@@ -20,7 +20,7 @@ export function createQuietSound() {
     },
     quieten(dim, finished, hidden) {
       if (!gain) return;
-      const target = enabled && !hidden && !finished ? .026 * (1 - dim) ** 2 : 0;
+      const target = enabled && !hidden && !finished ? .026 * (1 - Math.max(0, Math.min(1, dim))) ** 2 : 0;
       gain.gain.setTargetAtTime(target, context.currentTime, 1.6);
     },
   };

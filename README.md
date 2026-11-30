@@ -29,3 +29,7 @@ Hand-in
 Node 22.18+ runs `MAKEFUN_OUTPUT_DIR=/path/to/empty-output node main.ts`. The grader uses /output. The output contains game/, screenshots/, and dossier.json, with no installation or network step.
 
 MIT licensed. All app artwork and sounds are authored in this repository; no third-party game assets.
+
+Verification
+
+`node tests/puzzle.mjs` checks the calm puzzle and breathing transitions. `node tests/sound.mjs` checks synthesized audio gain and silence. `node tests/handin.mjs` uses a scratch directory under /work to check output determinism, caps, stale screenshot cleanup, and unsafe-output rejection. The maker's `tests/browser.py` uses Playwright and Chromium on the build worker to play the real UI and capture the four screenshots; these tools are not needed to run the app or hand-in program.
