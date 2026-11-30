@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#24262e">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; connect-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self' data:; object-src 'none'; base-uri 'none'">
+  <title>Lullock — The Tideglass</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="night.css">
+  <script type="module" src="session.js"></script>
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true"></div>
+  <header>
+    <a class="wordmark" href="./" aria-label="Lullock home"><span class="logo" aria-hidden="true">◔</span> lullock<span class="wordmark-dot">.</span></a>
+    <span class="edition">THE TIDEGLASS <span> / </span> AN EVENING RITUAL</span>
+    <button id="sound" class="small-button" aria-pressed="false">Sound off <span aria-hidden="true">♪</span></button>
+  </header>
+  <main>
+    <section class="introduction" aria-labelledby="headline">
+      <p class="eyebrow">LEAVE THE DAY HERE</p>
+      <h1 id="headline">Nothing left<br>to chase.</h1>
+      <p class="lede">Turn the tideglass, softly.<br>Let its three drifting veils<br>come home to the moon.</p>
+      <div class="ritual">
+        <p class="ritual-name">ONE PUZZLE. NO HURRY.</p>
+        <ol aria-label="The evening ritual">
+          <li id="step-turn" class="current"><span class="step-icon">↶</span><div>Turn<span>Bring the open seam to the light.</span></div></li>
+          <li id="step-settle"><span class="step-icon">◌</span><div>Settle<span>Each veil lets a little daylight go.</span></div></li>
+          <li id="step-breathe"><span class="step-icon">≈</span><div>Let go<span>A breath, and nothing more.</span></div></li>
+        </ol>
+      </div>
+      <p class="quiet-note">No score. No clock.<br>There is nowhere else to be.</p>
+    </section>
+    <section class="instrument" aria-label="The tideglass puzzle">
+      <div class="canvas-wrap">
+        <canvas id="tideglass" width="800" height="620" role="img" aria-label="Three circular veils around a moonlit tidal garden. Turn the active veil until its seam points toward the moon above."></canvas>
+        <div id="breathing" hidden aria-live="polite"><span class="eyebrow">THE TIDE HAS COME TO REST</span><h2 id="breath-word">Breathe in</h2><p id="breath-note">Let your shoulders soften.</p></div>
+      </div>
+      <div class="instrument-caption"><span class="caption-line"></span><span id="veil-name">THE OUTER VEIL</span><span class="caption-line"></span></div>
+      <p id="guidance" role="status" aria-live="polite">Turn until the little seam meets the moon.</p>
+      <div id="controls" class="controls">
+        <button id="left" class="turn-button" aria-label="Turn veil left">←</button>
+        <button id="settle" class="settle-button">Settle this veil <span aria-hidden="true">↵</span></button>
+        <button id="right" class="turn-button" aria-label="Turn veil right">→</button>
+      </div>
+      <div class="under-controls"><span id="keyboard-note">← → turn gently · Enter to settle</span><button id="assist">Let it drift home</button></div>
+      <button id="again" class="small-button" hidden>Another quiet evening</button>
+    </section>
+  </main>
+  <footer><span>A SMALL PLACE BETWEEN DAY & DREAM</span><button id="motion" aria-pressed="false">Less motion</button><span>MADE FOR SLOWING DOWN <span aria-hidden="true">✧</span></span></footer>
+</body>
+</html>

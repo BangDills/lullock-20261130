@@ -1,0 +1,9 @@
+{
+  "viewport": { "width": 1280, "height": 800 },
+  "screenshots": [
+    { "file": "01-tideglass.jpg", "state": "Opening puzzle; outer veil active" },
+    { "file": "02-last-veil.jpg", "state": "Two veils settled; room dimmed" },
+    { "file": "03-breathe.jpg", "state": "All veils settled; breathing cue" },
+    { "file": "04-goodnight.jpg", "state": "Two breaths complete; quiet resting state" }
+  ]
+}
